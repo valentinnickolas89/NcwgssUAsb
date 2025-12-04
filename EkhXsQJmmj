@@ -1,0 +1,19 @@
+import random
+
+def generate_random_number_list(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+random_numbers = generate_random_number_list(10)
+print(random_numbers)
+
+total_sum = sum(random_numbers)
+print(total_sum)
+
+max_number = max(random_numbers)
+print(max_number)
+
+average = total_sum / len(random_numbers)
+print(average)
+
+sorted_numbers = sorted(random_numbers)
+print(sorted_numbers)
